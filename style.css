@@ -1,0 +1,556 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;   
+}
+
+body {
+  font-family: "Nunito", "Segoe UI", Arial, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: black;
+  background: rgb(255, 253, 208);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+#classes .section-title,
+#trainers .section-title { 
+    color: black;
+}
+
+#classes .section-sub,
+#trainers .section-sub {
+    color: black;
+}
+#pricing .section-title {
+    color: black;
+}
+
+#pricing .section-sub {
+    color: black;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+section {
+  padding: 70px 0;
+}
+
+h1, h2, h3 {
+  font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+  line-height: 1.25;
+  color: navy;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.1rem;
+  margin-bottom: 10px;
+  color:white
+}
+
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: orange;
+  border-radius: 2px;
+  margin: 12px auto 0;
+}
+
+.section-sub {
+  text-align: center;
+  color: white;
+  font-size: 1.1rem;
+  margin: 14px 0 40px;
+}
+
+
+.btn {
+  display: inline-block;
+  background: orange;
+  color: white;
+  font-family: "Poppins", Arial, sans-serif;
+  font-weight: 600;
+  padding: 12px 28px;
+  border: 2px solid orange;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: darkorange;
+  border-color: darkorange;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid white;
+}
+
+.btn-outline:hover {
+  background: white;
+  border-color: white;
+  color: navy;
+}
+
+
+header {
+  background: navy;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+}
+
+.logo {
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.logo span {
+  color: orange;
+}
+
+.nav ul {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  font-weight: 600;
+}
+
+.nav ul a:hover {
+  color: orange;
+}
+
+.nav ul a.login-btn {
+  border: 2px solid orange;
+  padding: 6px 18px;
+  border-radius: 30px;
+}
+
+.nav ul a.login-btn:hover {
+  background: orange;
+  color: white;
+}
+
+
+#menu-toggle {
+  display: none;
+}
+
+.menu-icon {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+    url("front.png") center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 140px 0;
+}
+
+.hero h1 {
+  color: white;
+  font-size: 3.1rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  max-width: 620px;
+  margin: 0 auto 30px;
+  font-size: 1.2rem;
+}
+
+.hero .btn {
+  margin: 5px;
+}
+
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.about-grid img {
+  border-radius: 12px;
+}
+
+.about-grid h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.about-grid p {
+  margin-bottom: 12px;
+}
+
+.timing {
+  background: white;
+  padding: 16px 18px;
+  border-left: 5px solid orange;
+  margin-top: 15px;
+}
+
+
+.gray {
+  background: bisque;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.card-body h3 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.card-body p {
+  color: gray;
+}
+
+.trainer {
+  text-align: center;
+}
+
+.trainer .role {
+  color: darkorange;
+  font-weight: bold;
+}
+
+
+.gallery-section {
+  background: navy;
+}
+
+.gallery-section .section-title {
+  color: white;
+}
+
+.gallery-section .section-sub {
+  color: lightgray;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 200px;
+  gap: 6px;
+  padding: 6px;
+  background: orange;
+  border-radius: 10px;
+}
+
+.gallery figure {
+  position: relative;
+  overflow: hidden;
+}
+
+.gallery .big {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.gallery .wide {
+  grid-column: span 2;
+}
+
+.gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+
+.gallery figure:hover img {
+  transform: scale(1.08);
+}
+
+.gallery figcaption {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  padding: 24px 12px 8px;
+  color: white;
+  font-weight: 600;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+}
+
+
+.pricing {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.plan {
+  background: white;
+  border: 1px solid lightgray;
+  border-radius: 12px;
+  padding: 32px 22px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.plan.popular {
+  border: 3px solid orange;
+}
+
+.plan h3 {
+  font-size: 1.5rem;
+}
+
+.price {
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 2.3rem;
+  font-weight: bold;
+  color: darkorange;
+  margin: 12px 0;
+}
+
+.price small {
+  font-family: "Nunito", Arial, sans-serif;
+  font-size: 0.95rem;
+  color: gray;
+  font-weight: normal;
+}
+
+.plan li {
+  padding: 9px 0;
+  border-bottom: 1px solid lightgray;
+}
+
+.plan .btn {
+  margin-top: 22px;
+}
+
+
+.auth-section {
+  background-image: url("dumbell.avif");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.auth-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+.auth-box {
+  background: white;
+  border-top: 5px solid orange;
+  border-radius: 12px;
+  padding: 32px 28px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+.auth-box:target {
+  box-shadow: 0 0 0 3px orange;
+}
+
+.auth-box h3 {
+  font-size: 1.6rem;
+  margin-bottom: 6px;
+}
+
+.auth-box .note {
+  color: gray;
+  margin-bottom: 22px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.auth-box label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.auth-box input,
+.auth-box select {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 1rem;
+  font-family: inherit;
+  border: 2px solid lightgray;
+  border-radius: 8px;
+}
+
+.auth-box input:focus,
+.auth-box select:focus {
+  outline: none;
+  border-color: orange;
+}
+
+.auth-box .btn {
+  width: 100%;
+  margin-top: 6px;
+}
+
+.auth-switch {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 0.95rem;
+  color: gray;
+}
+
+.auth-switch a {
+  color: darkorange;
+  font-weight: bold;
+}
+
+
+footer {
+  background: navy;
+  color: lightgray;
+  padding: 50px 0 20px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+footer h3 {
+  color: white;
+  margin-bottom: 12px;
+}
+
+footer li {
+  margin-bottom: 6px;
+}
+
+footer a:hover {
+  color: orange;
+}
+
+.copy {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 800px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .nav {
+    position: relative;
+  }
+
+  .nav ul {
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: navy;
+    text-align: center;
+    padding-bottom: 10px;
+  }
+
+  .nav ul li {
+    padding: 12px 0;
+  }
+
+  #menu-toggle:checked ~ ul {
+    display: flex;
+  }
+
+  .hero {
+    padding: 90px 0;
+  }
+
+  .hero h1 {
+    font-size: 2.1rem;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 140px;
+  }
+}
